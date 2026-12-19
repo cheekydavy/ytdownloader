@@ -1,6 +1,6 @@
 Flask==2.3.3
 Flask-Limiter==3.10.1
-yt-dlp[default]==2026.11.23
+yt-dlp[default]==2026.12.12
 requests>=2.32.2,<3
 apify-client==1.6.0
 gunicorn==23.0.0
